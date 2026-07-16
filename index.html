@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Desa</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+.header{
+    background:linear-gradient(90deg,#0057d9,#c400ff);
+    color:white;
+    padding:15px;
+}
+
+.nav{
+    display:flex;
+    gap:20px;
+}
+
+.hero{
+    text-align:center;
+    color:white;
+    padding:80px 20px;
+    background:url('desa.jpg') center/cover;
+}
+
+.search-box{
+    width:60%;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    padding:20px;
+}
+
+.card{
+    padding:30px;
+    text-align:center;
+    color:white;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.blue{background:#00bcd4;}
+.yellow{background:#ffc107;}
+.green{background:#4caf50;}
+.purple{background:#9c27b0;}
+.pink{background:#e91e63;}
+
+.section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="nav">
+        <div>Profil Desa</div>
+        <div>Kependudukan</div>
+        <div>Lembaga Desa</div>
+        <div>IDM</div>
+    </div>
+</div>
+
+<div class="hero">
+    <h1>SISTEM INFORMASI DESA</h1>
+    <h3>Desa Kota Baru</h3>
+
+    <input class="search-box" type="text"
+    placeholder="Cari informasi...">
+</div>
+
+<div class="menu">
+    <div class="card blue">Peta Desa</div>
+    <div class="card yellow">Produk Hukum</div>
+    <div class="card green">Informasi Publik</div>
+    <div class="card purple">Berita Desa</div>
+    <div class="card pink">Album Galeri</div>
+    <div class="card blue">Pengaduan</div>
+</div>
+
+<div class="section">
+    <h2>Sambutan Kepala Desa</h2>
+    <p>
+        Selamat datang di Website Resmi Desa Kayu Bulan.
+        Website ini menyediakan informasi desa,
+        pelayanan masyarakat, berita dan kegiatan desa.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Aparatur Desa</h2>
+    <p>Data aparatur desa dapat ditampilkan di sini.</p>
+</div>
+
+</body>
+</html>
